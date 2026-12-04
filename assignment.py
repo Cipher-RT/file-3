@@ -28,7 +28,7 @@ def ReadPlayers(FileName):
         n = f.readline().strip()
         while n != "":
             score = int(f.readline().strip())
-            players.append(n, score)
+            players.append([n, score])
             n = f.readline().strip()
         f.close()
     except:
