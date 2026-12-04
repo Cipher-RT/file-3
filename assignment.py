@@ -88,7 +88,7 @@ def ReadEmployees(FileName):
             try:
                 bonus=float(temp)
                 title=f.readline().strip()
-            except
+            except:
                 bonus=0
                 title=temp
             people.append([id,pay,title,bonus])
