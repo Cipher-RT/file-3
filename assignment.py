@@ -78,4 +78,24 @@ def WritePlayers(FileName, Players):
 # Exercise 4
 def ReadEmployees(FileName):
     # Write your code here
+    people=[]
+    try:
+        f=open(FileName,"r")
+        id=f.readline().strip()
+        while id!="":
+            pay = float(f.readline().strip())
+            temp=f.readline().strip()
+            try:
+                bonus=float(temp)
+                title=f.readline().strip()
+            except
+                bonus=0
+                title=temp
+            people.append([id,pay,title,bonus])
+            id=f.readline().strip()
+        f.close()
+    except:
+        print("File not found")
+        return []
+    return people
     pass
