@@ -22,6 +22,19 @@ class Question:
 # Exercise 1
 def ReadPlayers(FileName):
     # Write your code here
+    players = []
+    try:
+        f = open(FileName, "r")
+        n = f.readline().strip()
+        while n != "":
+            score = int(f.readline().strip())
+            players.append(n, score)
+            n = f.readline().strip()
+        f.close()
+    except:
+        print("File not found")
+        return []
+    return players
     pass
 
 
@@ -40,4 +53,5 @@ def WritePlayers(FileName, Players):
 # Exercise 4
 def ReadEmployees(FileName):
     # Write your code here
+    pass
     pass
